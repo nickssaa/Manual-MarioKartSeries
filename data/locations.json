@@ -11458,301 +11458,301 @@
     {
       "name": "SNES Mario Circuit 1 (MKWld) (50cc)",
       "region": "MKWld Bonus SNES Tracks (50cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "50cc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 1 (MKWld) (100cc)",
       "region": "MKWld Bonus SNES Tracks (100cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "100cc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 1 (MKWld) (150cc)",
       "region": "MKWld Bonus SNES Tracks (150cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "150cc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 1 (MKWld) (MM)",
       "region": "MKWld Bonus SNES Tracks (MM)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "MMcc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 1 (MKWld) (TT)",
       "region": "MKWld Bonus SNES Tracks (TT)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "TTcc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 2 (MKWld) (50cc)",
       "region": "MKWld Bonus SNES Tracks (50cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "50cc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 2 (MKWld) (100cc)",
       "region": "MKWld Bonus SNES Tracks (100cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "100cc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 2 (MKWld) (150cc)",
       "region": "MKWld Bonus SNES Tracks (150cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "150cc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 2 (MKWld) (MM)",
       "region": "MKWld Bonus SNES Tracks (MM)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "MMcc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 2 (MKWld) (TT)",
       "region": "MKWld Bonus SNES Tracks (TT)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "TTcc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 3 (MKWld) (50cc)",
       "region": "MKWld Bonus SNES Tracks (50cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "50cc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 3 (MKWld) (100cc)",
       "region": "MKWld Bonus SNES Tracks (100cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "100cc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 3 (MKWld) (150cc)",
       "region": "MKWld Bonus SNES Tracks (150cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "150cc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 3 (MKWld) (MM)",
       "region": "MKWld Bonus SNES Tracks (MM)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "MMcc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 3 (MKWld) (TT)",
       "region": "MKWld Bonus SNES Tracks (TT)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "TTcc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 1 (MKWld) (50cc)",
       "region": "MKWld Bonus SNES Tracks (50cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "50cc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 1 (MKWld) (100cc)",
       "region": "MKWld Bonus SNES Tracks (100cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "100cc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 1 (MKWld) (150cc)",
       "region": "MKWld Bonus SNES Tracks (150cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "150cc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 1 (MKWld) (MM)",
       "region": "MKWld Bonus SNES Tracks (MM)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "MMcc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 1 (MKWld) (TT)",
       "region": "MKWld Bonus SNES Tracks (TT)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "TTcc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 2 (MKWld) (50cc)",
       "region": "MKWld Bonus SNES Tracks (50cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "50cc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 2 (MKWld) (100cc)",
       "region": "MKWld Bonus SNES Tracks (100cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "100cc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 2 (MKWld) (150cc)",
       "region": "MKWld Bonus SNES Tracks (150cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "150cc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 2 (MKWld) (MM)",
       "region": "MKWld Bonus SNES Tracks (MM)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "MMcc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 2 (MKWld) (TT)",
       "region": "MKWld Bonus SNES Tracks (TT)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "TTcc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 3 (MKWld) (50cc)",
       "region": "MKWld Bonus SNES Tracks (50cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "50cc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 3 (MKWld) (100cc)",
       "region": "MKWld Bonus SNES Tracks (100cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "100cc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 3 (MKWld) (150cc)",
       "region": "MKWld Bonus SNES Tracks (150cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "150cc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 3 (MKWld) (MM)",
       "region": "MKWld Bonus SNES Tracks (MM)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "MMcc"],
       "requires": ""
     },
     {
       "name": "SNES Ghost Valley 3 (MKWld) (TT)",
       "region": "MKWld Bonus SNES Tracks (TT)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "TTcc"],
       "requires": ""
     },
     {
       "name": "SNES Choco Island 1 (MKWld) (50cc)",
       "region": "MKWld Bonus SNES Tracks (50cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "50cc"],
       "requires": ""
     },
     {
       "name": "SNES Choco Island 1 (MKWld) (100cc)",
       "region": "MKWld Bonus SNES Tracks (100cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "100cc"],
       "requires": ""
     },
     {
       "name": "SNES Choco Island 1 (MKWld) (150cc)",
       "region": "MKWld Bonus SNES Tracks (150cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "150cc"],
       "requires": ""
     },
     {
       "name": "SNES Choco Island 1 (MKWld) (MM)",
       "region": "MKWld Bonus SNES Tracks (MM)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "MMcc"],
       "requires": ""
     },
     {
       "name": "SNES Choco Island 1 (MKWld) (TT)",
       "region": "MKWld Bonus SNES Tracks (TT)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "TTcc"],
       "requires": ""
     },
     {
       "name": "SNES Choco Island 2 (MKWld) (50cc)",
       "region": "MKWld Bonus SNES Tracks (50cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "50cc"],
       "requires": ""
     },
     {
       "name": "SNES Choco Island 2 (MKWld) (100cc)",
       "region": "MKWld Bonus SNES Tracks (100cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "100cc"],
       "requires": ""
     },
     {
       "name": "SNES Choco Island 2 (MKWld) (150cc)",
       "region": "MKWld Bonus SNES Tracks (150cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "150cc"],
       "requires": ""
     },
     {
       "name": "SNES Choco Island 2 (MKWld) (MM)",
       "region": "MKWld Bonus SNES Tracks (MM)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "MMcc"],
       "requires": ""
     },
     {
       "name": "SNES Choco Island 2 (MKWld) (TT)",
       "region": "MKWld Bonus SNES Tracks (TT)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "TTcc"],
       "requires": ""
     },
     {
       "name": "SNES Koopa Beach 1 (MKWld) (50cc)",
       "region": "MKWld Bonus SNES Tracks (50cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "50cc"],
       "requires": ""
     },
     {
       "name": "SNES Koopa Beach 1 (MKWld) (100cc)",
       "region": "MKWld Bonus SNES Tracks (100cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "100cc"],
       "requires": ""
     },
     {
       "name": "SNES Koopa Beach 1 (MKWld) (150cc)",
       "region": "MKWld Bonus SNES Tracks (150cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "150cc"],
       "requires": ""
     },
     {
       "name": "SNES Koopa Beach 1 (MKWld) (MM)",
       "region": "MKWld Bonus SNES Tracks (MM)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "MMcc"],
       "requires": ""
     },
     {
       "name": "SNES Koopa Beach 1 (MKWld) (TT)",
       "region": "MKWld Bonus SNES Tracks (TT)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "TTcc"],
       "requires": ""
     },
     {
       "name": "SNES Vanilla Lake 1 (MKWld) (50cc)",
       "region": "MKWld Bonus SNES Tracks (50cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "50cc"],
       "requires": ""
     },
     {
       "name": "SNES Vanilla Lake 1 (MKWld) (100cc)",
       "region": "MKWld Bonus SNES Tracks (100cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "100cc"],
       "requires": ""
     },
     {
       "name": "SNES Vanilla Lake 1 (MKWld) (150cc)",
       "region": "MKWld Bonus SNES Tracks (150cc)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "150cc"],
       "requires": ""
     },
     {
       "name": "SNES Vanilla Lake 1 (MKWld) (MM)",
       "region": "MKWld Bonus SNES Tracks (MM)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "MMcc"],
       "requires": ""
     },
     {
       "name": "SNES Vanilla Lake 1 (MKWld) (TT)",
       "region": "MKWld Bonus SNES Tracks (TT)",
-      "category": ["MKWld Bonus SNES Tracks"],
+      "category": ["MKWld Bonus SNES Tracks", "TTcc"],
       "requires": ""
     },
     {
