@@ -44,7 +44,7 @@ class EnabledGames(OptionSet):
 
 class EnabledCCs(OptionSet):
     display_name = "Enabled CCs"
-    valid_keys = ['50cc', '100cc', '150cc', '200cc', 'MM', 'TT']
+    valid_keys = ['50cc', '100cc', '150cc', '200cc', 'MM', 'TT', 'TT200']
     default = frozenset(valid_keys)
     group = "CC Selection"
 

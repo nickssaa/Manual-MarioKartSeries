@@ -2404,25 +2404,25 @@
     {
       "name": "All Cup Tour (50cc)",
       "region": "MKDD All Cup Tour",
-      "category": ["MKDD All Cup Tour"],
+      "category": ["MKDD All Cup Tour", "50cc"],
       "requires": ""
     },
     {
       "name": "All Cup Tour (100cc)",
       "region": "MKDD All Cup Tour",
-      "category": ["MKDD All Cup Tour"],
+      "category": ["MKDD All Cup Tour", "100cc"],
       "requires": ""
     },
     {
       "name": "All Cup Tour (150cc)",
       "region": "MKDD All Cup Tour",
-      "category": ["MKDD All Cup Tour"],
+      "category": ["MKDD All Cup Tour", "150cc"],
       "requires": ""
     },
     {
       "name": "All Cup Tour (MM)",
       "region": "MKDD All Cup Tour",
-      "category": ["MKDD All Cup Tour"],
+      "category": ["MKDD All Cup Tour", "MMcc"],
       "requires": ""
     },
     {
@@ -6094,25 +6094,25 @@
     {
       "name": "Mario Kart Stadium (TT200)",
       "region": "MK8 Mushroom Cup (TT200)",
-      "category": ["MK8 Mushroom Cup", "TTcc"],
+      "category": ["MK8 Mushroom Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Water Park (TT200)",
       "region": "MK8 Mushroom Cup (TT200)",
-      "category": ["MK8 Mushroom Cup", "TTcc"],
+      "category": ["MK8 Mushroom Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Sweet Sweet Canyon (TT200)",
       "region": "MK8 Mushroom Cup (TT200)",
-      "category": ["MK8 Mushroom Cup", "TTcc"],
+      "category": ["MK8 Mushroom Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Thwomp Ruins (TT200)",
       "region": "MK8 Mushroom Cup (TT200)",
-      "category": ["MK8 Mushroom Cup", "TTcc"],
+      "category": ["MK8 Mushroom Cup", "TT200cc"],
       "requires": ""
     },
     {
@@ -6262,25 +6262,25 @@
     {
       "name": "Mario Circuit (MK8) (TT200)",
       "region": "MK8 Flower Cup (TT200)",
-      "category": ["MK8 Flower Cup", "TTcc"],
+      "category": ["MK8 Flower Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Toad Harbor (TT200)",
       "region": "MK8 Flower Cup (TT200)",
-      "category": ["MK8 Flower Cup", "TTcc"],
+      "category": ["MK8 Flower Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Twisted Mansion (TT200)",
       "region": "MK8 Flower Cup (TT200)",
-      "category": ["MK8 Flower Cup", "TTcc"],
+      "category": ["MK8 Flower Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Shy Guy Falls (TT200)",
       "region": "MK8 Flower Cup (TT200)",
-      "category": ["MK8 Flower Cup", "TTcc"],
+      "category": ["MK8 Flower Cup", "TT200cc"],
       "requires": ""
     },
     {
@@ -6430,25 +6430,25 @@
     {
       "name": "Sunshine Airport (TT200)",
       "region": "MK8 Star Cup (TT200)",
-      "category": ["MK8 Star Cup", "TTcc"],
+      "category": ["MK8 Star Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Dolphin Shoals (TT200)",
       "region": "MK8 Star Cup (TT200)",
-      "category": ["MK8 Star Cup", "TTcc"],
+      "category": ["MK8 Star Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Electrodrome (TT200)",
       "region": "MK8 Star Cup (TT200)",
-      "category": ["MK8 Star Cup", "TTcc"],
+      "category": ["MK8 Star Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Mount Wario (TT200)",
       "region": "MK8 Star Cup (TT200)",
-      "category": ["MK8 Star Cup", "TTcc"],
+      "category": ["MK8 Star Cup", "TT200cc"],
       "requires": ""
     },
     {
@@ -6598,25 +6598,25 @@
     {
       "name": "Cloudtop Cruise (TT200)",
       "region": "MK8 Special Cup (TT200)",
-      "category": ["MK8 Special Cup", "TTcc"],
+      "category": ["MK8 Special Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Bone-Dry Dunes (TT200)",
       "region": "MK8 Special Cup (TT200)",
-      "category": ["MK8 Special Cup", "TTcc"],
+      "category": ["MK8 Special Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Bowser's Castle (MK8) (TT200)",
       "region": "MK8 Special Cup (TT200)",
-      "category": ["MK8 Special Cup", "TTcc"],
+      "category": ["MK8 Special Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Rainbow Road (MK8) (TT200)",
       "region": "MK8 Special Cup (TT200)",
-      "category": ["MK8 Special Cup", "TTcc"],
+      "category": ["MK8 Special Cup", "TT200cc"],
       "requires": ""
     },
     {
@@ -6766,25 +6766,25 @@
     {
       "name": "Wii Moo Moo Meadows (MK8) (TT200)",
       "region": "MK8 Shell Cup (TT200)",
-      "category": ["MK8 Shell Cup", "TTcc"],
+      "category": ["MK8 Shell Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "GBA Mario Circuit (TT200)",
       "region": "MK8 Shell Cup (TT200)",
-      "category": ["MK8 Shell Cup", "TTcc"],
+      "category": ["MK8 Shell Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "DS Cheep Cheep Beach (TT200)",
       "region": "MK8 Shell Cup (TT200)",
-      "category": ["MK8 Shell Cup", "TTcc"],
+      "category": ["MK8 Shell Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "N64 Toad's Turnpike (TT200)",
       "region": "MK8 Shell Cup (TT200)",
-      "category": ["MK8 Shell Cup", "TTcc"],
+      "category": ["MK8 Shell Cup", "TT200cc"],
       "requires": ""
     },
     {
@@ -6934,25 +6934,25 @@
     {
       "name": "GCN Dry Dry Desert (TT200)",
       "region": "MK8 Banana Cup (TT200)",
-      "category": ["MK8 Banana Cup", "TTcc"],
+      "category": ["MK8 Banana Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "SNES Donut Plains 3 (MK8) (TT200)",
       "region": "MK8 Banana Cup (TT200)",
-      "category": ["MK8 Banana Cup", "TTcc"],
+      "category": ["MK8 Banana Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "N64 Royal Raceway (TT200)",
       "region": "MK8 Banana Cup (TT200)",
-      "category": ["MK8 Banana Cup", "TTcc"],
+      "category": ["MK8 Banana Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "3DS DK Jungle (TT200)",
       "region": "MK8 Banana Cup (TT200)",
-      "category": ["MK8 Banana Cup", "TTcc"],
+      "category": ["MK8 Banana Cup", "TT200cc"],
       "requires": ""
     },
     {
@@ -7102,25 +7102,25 @@
     {
       "name": "DS Wario Stadium (TT200)",
       "region": "MK8 Leaf Cup (TT200)",
-      "category": ["MK8 Leaf Cup", "TTcc"],
+      "category": ["MK8 Leaf Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "GCN Sherbet Land (TT200)",
       "region": "MK8 Leaf Cup (TT200)",
-      "category": ["MK8 Leaf Cup", "TTcc"],
+      "category": ["MK8 Leaf Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "3DS Music Park (TT200)",
       "region": "MK8 Leaf Cup (TT200)",
-      "category": ["MK8 Leaf Cup", "TTcc"],
+      "category": ["MK8 Leaf Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "N64 Yoshi Valley (TT200)",
       "region": "MK8 Leaf Cup (TT200)",
-      "category": ["MK8 Leaf Cup", "TTcc"],
+      "category": ["MK8 Leaf Cup", "TT200cc"],
       "requires": ""
     },
     {
@@ -7270,25 +7270,25 @@
     {
       "name": "DS Tick-Tock Clock (TT200)",
       "region": "MK8 Lightning Cup (TT200)",
-      "category": ["MK8 Lightning Cup", "TTcc"],
+      "category": ["MK8 Lightning Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "3DS Piranha Plant Slide (TT200)",
       "region": "MK8 Lightning Cup (TT200)",
-      "category": ["MK8 Lightning Cup", "TTcc"],
+      "category": ["MK8 Lightning Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Wii Grumble Volcano (TT200)",
       "region": "MK8 Lightning Cup (TT200)",
-      "category": ["MK8 Lightning Cup", "TTcc"],
+      "category": ["MK8 Lightning Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "N64 Rainbow Road (TT200)",
       "region": "MK8 Lightning Cup (TT200)",
-      "category": ["MK8 Lightning Cup", "TTcc"],
+      "category": ["MK8 Lightning Cup", "TT200cc"],
       "requires": ""
     },
     {
@@ -7438,25 +7438,25 @@
     {
       "name": "GCN Yoshi Circuit (MK8) (TT200)",
       "region": "MK8 Egg Cup (TT200)",
-      "category": ["MK8 Egg Cup", "TTcc"],
+      "category": ["MK8 Egg Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Excitebike Arena (TT200)",
       "region": "MK8 Egg Cup (TT200)",
-      "category": ["MK8 Egg Cup", "TTcc"],
+      "category": ["MK8 Egg Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Dragon Driftway (TT200)",
       "region": "MK8 Egg Cup (TT200)",
-      "category": ["MK8 Egg Cup", "TTcc"],
+      "category": ["MK8 Egg Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Mute City (TT200)",
       "region": "MK8 Egg Cup (TT200)",
-      "category": ["MK8 Egg Cup", "TTcc"],
+      "category": ["MK8 Egg Cup", "TT200cc"],
       "requires": ""
     },
     {
@@ -7606,25 +7606,25 @@
     {
       "name": "Wii Wario's Gold Mine (TT200)",
       "region": "MK8 Triforce Cup (TT200)",
-      "category": ["MK8 Triforce Cup", "TTcc"],
+      "category": ["MK8 Triforce Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "SNES Rainbow Road (MK8) (TT200)",
       "region": "MK8 Triforce Cup (TT200)",
-      "category": ["MK8 Triforce Cup", "TTcc"],
+      "category": ["MK8 Triforce Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Ice Ice Outpost (TT200)",
       "region": "MK8 Triforce Cup (TT200)",
-      "category": ["MK8 Triforce Cup", "TTcc"],
+      "category": ["MK8 Triforce Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Hyrule Circuit (TT200)",
       "region": "MK8 Triforce Cup (TT200)",
-      "category": ["MK8 Triforce Cup", "TTcc"],
+      "category": ["MK8 Triforce Cup", "TT200cc"],
       "requires": ""
     },
     {
@@ -7774,25 +7774,25 @@
     {
       "name": "GCN Baby Park (MK8) (TT200)",
       "region": "MK8 Crossing Cup (TT200)",
-      "category": ["MK8 Crossing Cup", "TTcc"],
+      "category": ["MK8 Crossing Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "GBA Cheese Land (TT200)",
       "region": "MK8 Crossing Cup (TT200)",
-      "category": ["MK8 Crossing Cup", "TTcc"],
+      "category": ["MK8 Crossing Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Wild Woods (TT200)",
       "region": "MK8 Crossing Cup (TT200)",
-      "category": ["MK8 Crossing Cup", "TTcc"],
+      "category": ["MK8 Crossing Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Animal Crossing (TT200)",
       "region": "MK8 Crossing Cup (TT200)",
-      "category": ["MK8 Crossing Cup", "TTcc"],
+      "category": ["MK8 Crossing Cup", "TT200cc"],
       "requires": ""
     },
     {
@@ -7942,25 +7942,25 @@
     {
       "name": "3DS Neo Bowser City (TT200)",
       "region": "MK8 Bell Cup (TT200)",
-      "category": ["MK8 Bell Cup", "TTcc"],
+      "category": ["MK8 Bell Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "GBA Ribbon Road (TT200)",
       "region": "MK8 Bell Cup (TT200)",
-      "category": ["MK8 Bell Cup", "TTcc"],
+      "category": ["MK8 Bell Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Super Bell Subway (TT200)",
       "region": "MK8 Bell Cup (TT200)",
-      "category": ["MK8 Bell Cup", "TTcc"],
+      "category": ["MK8 Bell Cup", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Big Blue (TT200)",
       "region": "MK8 Bell Cup (TT200)",
-      "category": ["MK8 Bell Cup", "TTcc"],
+      "category": ["MK8 Bell Cup", "TT200cc"],
       "requires": ""
     },
     {
@@ -8110,25 +8110,25 @@
     {
       "name": "Tour Paris Promenade (TT200)",
       "region": "MK8 Golden Dash Cup (TT200)",
-      "category": ["MK8 Golden Dash Cup", "BCP", "TTcc"],
+      "category": ["MK8 Golden Dash Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "3DS Toad Circuit (TT200)",
       "region": "MK8 Golden Dash Cup (TT200)",
-      "category": ["MK8 Golden Dash Cup", "BCP", "TTcc"],
+      "category": ["MK8 Golden Dash Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "N64 Choco Mountain (MK8) (TT200)",
       "region": "MK8 Golden Dash Cup (TT200)",
-      "category": ["MK8 Golden Dash Cup", "BCP", "TTcc"],
+      "category": ["MK8 Golden Dash Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Wii Coconut Mall (MK8) (TT200)",
       "region": "MK8 Golden Dash Cup (TT200)",
-      "category": ["MK8 Golden Dash Cup", "BCP", "TTcc"],
+      "category": ["MK8 Golden Dash Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
@@ -8278,25 +8278,25 @@
     {
       "name": "Tour Tokyo Blur (TT200)",
       "region": "MK8 Lucky Cat Cup (TT200)",
-      "category": ["MK8 Lucky Cat Cup", "BCP", "TTcc"],
+      "category": ["MK8 Lucky Cat Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "DS Shroom Ridge (TT200)",
       "region": "MK8 Lucky Cat Cup (TT200)",
-      "category": ["MK8 Lucky Cat Cup", "BCP", "TTcc"],
+      "category": ["MK8 Lucky Cat Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "GBA Sky Garden (MK8) (TT200)",
       "region": "MK8 Lucky Cat Cup (TT200)",
-      "category": ["MK8 Lucky Cat Cup", "BCP", "TTcc"],
+      "category": ["MK8 Lucky Cat Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Ninja Hideaway (TT200)",
       "region": "MK8 Lucky Cat Cup (TT200)",
-      "category": ["MK8 Lucky Cat Cup", "BCP", "TTcc"],
+      "category": ["MK8 Lucky Cat Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
@@ -8446,25 +8446,25 @@
     {
       "name": "Tour New York Minute (TT200)",
       "region": "MK8 Turnip Cup (TT200)",
-      "category": ["MK8 Turnip Cup", "BCP", "TTcc"],
+      "category": ["MK8 Turnip Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "SNES Mario Circuit 3 (MK8) (TT200)",
       "region": "MK8 Turnip Cup (TT200)",
-      "category": ["MK8 Turnip Cup", "BCP", "TTcc"],
+      "category": ["MK8 Turnip Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "N64 Kalimari Desert (MK8) (TT200)",
       "region": "MK8 Turnip Cup (TT200)",
-      "category": ["MK8 Turnip Cup", "BCP", "TTcc"],
+      "category": ["MK8 Turnip Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "DS Waluigi Pinball (MK8) (TT200)",
       "region": "MK8 Turnip Cup (TT200)",
-      "category": ["MK8 Turnip Cup", "BCP", "TTcc"],
+      "category": ["MK8 Turnip Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
@@ -8614,25 +8614,25 @@
     {
       "name": "Tour Sydney Sprint (TT200)",
       "region": "MK8 Propeller Cup (TT200)",
-      "category": ["MK8 Propeller Cup", "BCP", "TTcc"],
+      "category": ["MK8 Propeller Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "GBA Snow Land (TT200)",
       "region": "MK8 Propeller Cup (TT200)",
-      "category": ["MK8 Propeller Cup", "BCP", "TTcc"],
+      "category": ["MK8 Propeller Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Wii Mushroom Gorge (MK8) (TT200)",
       "region": "MK8 Propeller Cup (TT200)",
-      "category": ["MK8 Propeller Cup", "BCP", "TTcc"],
+      "category": ["MK8 Propeller Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Sky-High Sundae (TT200)",
       "region": "MK8 Propeller Cup (TT200)",
-      "category": ["MK8 Propeller Cup", "BCP", "TTcc"],
+      "category": ["MK8 Propeller Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
@@ -8782,25 +8782,25 @@
     {
       "name": "Tour London Loop (TT200)",
       "region": "MK8 Rock Cup (TT200)",
-      "category": ["MK8 Rock Cup", "BCP", "TTcc"],
+      "category": ["MK8 Rock Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "GBA Boo Lake (TT200)",
       "region": "MK8 Rock Cup (TT200)",
-      "category": ["MK8 Rock Cup", "BCP", "TTcc"],
+      "category": ["MK8 Rock Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "3DS Rock Rock Mountain (TT200)",
       "region": "MK8 Rock Cup (TT200)",
-      "category": ["MK8 Rock Cup", "BCP", "TTcc"],
+      "category": ["MK8 Rock Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Wii Maple Treeway (MK8) (TT200)",
       "region": "MK8 Rock Cup (TT200)",
-      "category": ["MK8 Rock Cup", "BCP", "TTcc"],
+      "category": ["MK8 Rock Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
@@ -8950,25 +8950,25 @@
     {
       "name": "Tour Berlin Byways (TT200)",
       "region": "MK8 Moon Cup (TT200)",
-      "category": ["MK8 Moon Cup", "BCP", "TTcc"],
+      "category": ["MK8 Moon Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "DS Peach Gardens (MK8) (TT200)",
       "region": "MK8 Moon Cup (TT200)",
-      "category": ["MK8 Moon Cup", "BCP", "TTcc"],
+      "category": ["MK8 Moon Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Merry Mountain (TT200)",
       "region": "MK8 Moon Cup (TT200)",
-      "category": ["MK8 Moon Cup", "BCP", "TTcc"],
+      "category": ["MK8 Moon Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "3DS Rainbow Road (TT200)",
       "region": "MK8 Moon Cup (TT200)",
-      "category": ["MK8 Moon Cup", "BCP", "TTcc"],
+      "category": ["MK8 Moon Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
@@ -9118,25 +9118,25 @@
     {
       "name": "Tour Amsterdam Drift (TT200)",
       "region": "MK8 Fruit Cup (TT200)",
-      "category": ["MK8 Fruit Cup", "BCP", "TTcc"],
+      "category": ["MK8 Fruit Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "GBA Riverside Park (TT200)",
       "region": "MK8 Fruit Cup (TT200)",
-      "category": ["MK8 Fruit Cup", "BCP", "TTcc"],
+      "category": ["MK8 Fruit Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Wii DK Summit (TT200)",
       "region": "MK8 Fruit Cup (TT200)",
-      "category": ["MK8 Fruit Cup", "BCP", "TTcc"],
+      "category": ["MK8 Fruit Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Yoshi's Island (TT200)",
       "region": "MK8 Fruit Cup (TT200)",
-      "category": ["MK8 Fruit Cup", "BCP", "TTcc"],
+      "category": ["MK8 Fruit Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
@@ -9286,25 +9286,25 @@
     {
       "name": "Tour Bangkok Rush (TT200)",
       "region": "MK8 Boomerang Cup (TT200)",
-      "category": ["MK8 Boomerang Cup", "BCP", "TTcc"],
+      "category": ["MK8 Boomerang Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "DS Mario Circuit (TT200)",
       "region": "MK8 Boomerang Cup (TT200)",
-      "category": ["MK8 Boomerang Cup", "BCP", "TTcc"],
+      "category": ["MK8 Boomerang Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "GCN Waluigi Stadium (MK8) (TT200)",
       "region": "MK8 Boomerang Cup (TT200)",
-      "category": ["MK8 Boomerang Cup", "BCP", "TTcc"],
+      "category": ["MK8 Boomerang Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Tour Singapore Speedway (TT200)",
       "region": "MK8 Boomerang Cup (TT200)",
-      "category": ["MK8 Boomerang Cup", "BCP", "TTcc"],
+      "category": ["MK8 Boomerang Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
@@ -9454,25 +9454,25 @@
     {
       "name": "Tour Athens Dash (TT200)",
       "region": "MK8 Feather Cup (TT200)",
-      "category": ["MK8 Feather Cup", "BCP", "TTcc"],
+      "category": ["MK8 Feather Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "GCN Daisy Cruiser (MK8) (TT200)",
       "region": "MK8 Feather Cup (TT200)",
-      "category": ["MK8 Feather Cup", "BCP", "TTcc"],
+      "category": ["MK8 Feather Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Wii Moonview Highway (TT200)",
       "region": "MK8 Feather Cup (TT200)",
-      "category": ["MK8 Feather Cup", "BCP", "TTcc"],
+      "category": ["MK8 Feather Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Squeaky Clean Sprint (TT200)",
       "region": "MK8 Feather Cup (TT200)",
-      "category": ["MK8 Feather Cup", "BCP", "TTcc"],
+      "category": ["MK8 Feather Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
@@ -9622,25 +9622,25 @@
     {
       "name": "Tour Los Angeles Laps (TT200)",
       "region": "MK8 Cherry Cup (TT200)",
-      "category": ["MK8 Cherry Cup", "BCP", "TTcc"],
+      "category": ["MK8 Cherry Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "GBA Sunset Wilds (TT200)",
       "region": "MK8 Cherry Cup (TT200)",
-      "category": ["MK8 Cherry Cup", "BCP", "TTcc"],
+      "category": ["MK8 Cherry Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Wii Koopa Cape (MK8) (TT200)",
       "region": "MK8 Cherry Cup (TT200)",
-      "category": ["MK8 Cherry Cup", "BCP", "TTcc"],
+      "category": ["MK8 Cherry Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Tour Vancouver Velocity (TT200)",
       "region": "MK8 Cherry Cup (TT200)",
-      "category": ["MK8 Cherry Cup", "BCP", "TTcc"],
+      "category": ["MK8 Cherry Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
@@ -9790,25 +9790,25 @@
     {
       "name": "Tour Rome Avanti (TT200)",
       "region": "MK8 Acorn Cup (TT200)",
-      "category": ["MK8 Acorn Cup", "BCP", "TTcc"],
+      "category": ["MK8 Acorn Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "GCN DK Mountain (MK8) (TT200)",
       "region": "MK8 Acorn Cup (TT200)",
-      "category": ["MK8 Acorn Cup", "BCP", "TTcc"],
+      "category": ["MK8 Acorn Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Wii Daisy Circuit (TT200)",
       "region": "MK8 Acorn Cup (TT200)",
-      "category": ["MK8 Acorn Cup", "BCP", "TTcc"],
+      "category": ["MK8 Acorn Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Piranha Plant Cove (TT200)",
       "region": "MK8 Acorn Cup (TT200)",
-      "category": ["MK8 Acorn Cup", "BCP", "TTcc"],
+      "category": ["MK8 Acorn Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
@@ -9958,25 +9958,25 @@
     {
       "name": "Tour Madrid Drive (TT200)",
       "region": "MK8 Spiny Cup (TT200)",
-      "category": ["MK8 Spiny Cup", "BCP", "TTcc"],
+      "category": ["MK8 Spiny Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "3DS Rosalina's Ice World (TT200)",
       "region": "MK8 Spiny Cup (TT200)",
-      "category": ["MK8 Spiny Cup", "BCP", "TTcc"],
+      "category": ["MK8 Spiny Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "SNES Bowser Castle 3 (MK8) (TT200)",
       "region": "MK8 Spiny Cup (TT200)",
-      "category": ["MK8 Spiny Cup", "BCP", "TTcc"],
+      "category": ["MK8 Spiny Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
       "name": "Wii Rainbow Road (TT200)",
       "region": "MK8 Spiny Cup (TT200)",
-      "category": ["MK8 Spiny Cup", "BCP", "TTcc"],
+      "category": ["MK8 Spiny Cup", "BCP", "TT200cc"],
       "requires": ""
     },
     {
