@@ -27,6 +27,13 @@
         "hidden": true
     },
     "BCP": {
-        "hidden": true
+        "hidden": true,
+        "yaml_option": ["enable_booster_course_pass"]
+    },
+    "Mission Mode Level Packs": {
+        "yaml_option": ["enable_mkds_mission_mode"]
+    },
+    "MKDS Mission Mode": {
+        "yaml_option": ["enable_mkds_mission_mode"]
     }
 }

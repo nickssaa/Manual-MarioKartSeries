@@ -22,10 +22,24 @@
         }
     },
     "user": {
+        "max_enabled_games": {
+            "type": "Range",
+            "range_start": 1,
+            "default": 9,
+            "range_end": 9,
+            "hidden": true
+        },
         "enable_booster_course_pass": {
             "type": "Toggle",
             "description": [
                 "If Mario Kart 8 is enabled, choose if Booster Course Pass Tracks/Cups are included"
+            ],
+            "default": true
+        },
+        "enable_mkds_mission_mode": {
+            "type": "Toggle",
+            "description": [
+                "If Mario Kart DS is enabled, choose if Mission Mode checks are present"
             ],
             "default": true
         },
