@@ -46,8 +46,7 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     enabled_games = get_option_value(multiworld, player, "enabled_games")
     if max_games < len(enabled_games):
         print(f"Manual_MarioKartSeries_arg7: max_enabled_games \"{max_games}\" is larger than enabled_games \"{len(enabled_games)}\". Randomly removing games from list...")
-        import random as r
-        enabled_games = set(r.sample(list(enabled_games), 2))
+        enabled_games = set(world.random.sample(sorted(enabled_games), 2))
         world.options.enabled_games.value = enabled_games
     pass
 
