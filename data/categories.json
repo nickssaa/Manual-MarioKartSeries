@@ -35,5 +35,8 @@
     },
     "MKDS Mission Mode": {
         "yaml_option": ["enable_mkds_mission_mode"]
+    },
+    "Starting Games": {
+        "yaml_option": {"starting_games"}
     }
 }

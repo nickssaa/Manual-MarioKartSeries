@@ -5,7 +5,7 @@
   "filler_item_name": "Coins",
   "starting_items": [
 	  {
-		  "item_categories": ["Games"],
+		  "item_categories": ["Starting Games"],
 		  "random": 1
 	  },
 	  {
