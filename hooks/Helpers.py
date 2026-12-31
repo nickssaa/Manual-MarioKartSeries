@@ -18,7 +18,11 @@ def before_is_item_enabled(multiworld: MultiWorld, player: int, item:  dict[str,
         enabled_games = list(get_option_value(multiworld, player, "enabled_games"))
         for i in range(len(enabled_games)):
             enabled_games[i] = MAP[enabled_games[i]]
-        return any(games in i for i in item["category"] for games in enabled_games)  # True if they're in the yaml, false if they're not
+        if not any(games in i for i in item["category"] for games in enabled_games):  # True if they're in the yaml, false if they're not
+            return False
+    if any("cc" in i for i in item["category"]):
+        enabled_ccs = list(get_option_value(multiworld, player, "enabled_ccs"))
+        return any((ccs == i) or (ccs+'cc' == i)for i in item["category"] for ccs in enabled_ccs)  # True if they're in the yaml, false if they're not
     return None
 
 # Use this if you want to override the default behavior of is_option_enabled
@@ -31,7 +35,11 @@ def before_is_location_enabled(multiworld: MultiWorld, player: int, location:  d
         enabled_games = list(get_option_value(multiworld, player, "enabled_games"))
         for i in range(len(enabled_games)):
             enabled_games[i] = MAP[enabled_games[i]]
-        return any(games in location["region"] for games in enabled_games)  # True if they're in the yaml, false if they're not
+        if not any(games in location["region"] for games in enabled_games):  # True if they're in the yaml, false if they're not
+            return False
+    if any("cc" in i for i in location["category"]):
+        enabled_ccs = list(get_option_value(multiworld, player, "enabled_ccs"))
+        return any((ccs == i) or (ccs+'cc' == i) for i in location["category"] for ccs in enabled_ccs)  # True if they're in the yaml, false if they're not
     return None
 
 # Use this if you want to override the default behavior of is_option_enabled

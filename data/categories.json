@@ -28,5 +28,27 @@
     },
     "BCP": {
         "hidden": true
+    },
+    "50cc": {
+        "hidden": true
+    },
+    "100cc": {
+        "hidden": true
+    },
+    "150cc": {
+        "hidden": true
+    },
+    "200cc": {
+        "hidden": true
+    },
+    "MMcc": {
+        "hidden": true
+    },
+    "TTcc": {
+        "hidden": true
+    },
+    "TT200cc": {
+        "hidden": true
     }
+
 }

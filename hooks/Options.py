@@ -42,9 +42,17 @@ class EnabledGames(OptionSet):
     default = frozenset(valid_keys)              # This makes the default value list all of them.  It's easier for a player to delete ones they don't have than it is to guess what should be added.
     group = "Game Selection"
 
+class EnabledCCs(OptionSet):
+    display_name = "Enabled CCs"
+    valid_keys = ['50cc', '100cc', '150cc', '200cc', 'MM', 'TT', 'TT200']
+    default = frozenset(valid_keys)
+    group = "CC Selection"
+
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them
 def before_options_defined(options: dict[str, Type[Option[Any]]]) -> dict[str, Type[Option[Any]]]:
     options["enabled_games"] = EnabledGames  # This registers the yaml option as `enabled_games`
+    options["enabled_ccs"] = EnabledCCs
+
     return options
 
 # This is called after any manual options are defined, in case you want to see what options are defined or want to modify the defined options

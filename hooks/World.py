@@ -6,6 +6,7 @@ from BaseClasses import MultiWorld, CollectionState, Item
 # Object classes from Manual -- extending AP core -- representing items and locations that are used in generation
 from ..Items import ManualItem
 from ..Locations import ManualLocation
+from Options import OptionError
 
 # Raw JSON data from the Manual apworld, respectively:
 #          data/game.json, data/items.json, data/locations.json, data/regions.json
@@ -42,6 +43,10 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     This is the earliest hook called during generation, before anything else is done.
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
+    if get_option_value(multiworld, player, "enabled_games") == set():
+        raise OptionError(f"{world.player_name} doesn't have any games enabled. Please enable games before you generate your world.")
+    if get_option_value(multiworld, player, "enabled_ccs") == set():
+        raise OptionError(f"{world.player_name} doesn't have any ccs enabled. Please enable some ccs before you generate your world.")
     pass
 
 # Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.
